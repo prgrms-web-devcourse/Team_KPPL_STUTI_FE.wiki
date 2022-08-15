@@ -59,18 +59,18 @@ local의 `feature/*`와 `develop` 브랜치를 최신화 하기 위해 다음 �
 
 ## Github Issues & Projects
 
-#### 1. `Issue` 생성 시  `project(STUTI-FE), Assigness` 등록하기
+**1. `Issue` 생성 시  `project(STUTI-FE), Assigness` 등록하기**
 `project` 등록하면 자동으로 `project`의 `Todo`에 추가됨
 
 ![image](https://user-images.githubusercontent.com/73787590/184623955-f04c133b-468c-4463-8de9-c9765105a09c.png)
 
 
-#### 2. `project`의 `Todo` 작업 수동으로 `In Progress`로 옮기기
+**2. `project`의 `Todo` 작업 수동으로 `In Progress`로 옮기기**
 `Todo` 작업 시작 전, `In Progress` 진행 상황 파악을 하기 위함
 
 ![image](https://user-images.githubusercontent.com/73787590/184624301-5fe5c946-121f-4e9a-9564-41259a0b641f.png)
 
-#### 3. PR 생성 후 `Development(Issue), Assigness` 등록하기
+**3. PR 생성 후 `Development(Issue), Assigness` 등록하기**
 PR `approval` 후 `merge`되면 자동으로 `project`에서 `Done`으로 이동됨
 
 ![image](https://user-images.githubusercontent.com/73787590/184624673-afcce045-2b51-444f-9f85-ea309ff8dda1.png)
