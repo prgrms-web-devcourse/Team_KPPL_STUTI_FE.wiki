@@ -17,6 +17,8 @@
   | chore | 그 외(패키지 추가, 파일 삭제 등) |
 
 <br/>
+<br/>
+<br/>
 
 ## Git Branch Strategy
 
@@ -55,6 +57,8 @@ local의 `feature/*`와 `develop` 브랜치를 최신화 하기 위해 다음 �
   - `git push -f`
 3. reabse conflict이 발생하면 해당 부분의 담당자와 해결한다.
 
+<br/>
+<br/>
 <br/>
 
 ## Github Issues & Projects
